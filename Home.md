@@ -50,7 +50,7 @@ HTMLファイルを生成する場合は、これをチェックしてくださ�
 
 変換対象としたiTunesのプレイリスト画面です。
 
-![iTunes画面](http://kodiful.com/misc/itunes.png?)
+![iTunes画面](http://kodiful.com/misc/itunes.png)
 
 音楽ファイルが全部で25,000余りありますが、変換処理は数分で完了しました。
 
