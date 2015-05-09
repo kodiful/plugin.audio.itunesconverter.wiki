@@ -30,7 +30,7 @@ Kodiのプレイリストファイル（m3uファイル）に出力する音楽�
 
 Windows 7；"file://localhost/" → ""
 
-Mac OS X："file:///" → "/"
+Mac OS X："file://" → ""
 
 
 ***
