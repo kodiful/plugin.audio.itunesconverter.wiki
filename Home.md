@@ -16,15 +16,15 @@ iTunesプレイリストコンバータは、iTunesが管理しているライ�
 
 ####iTunes Music Library.xmlへのパス
 
-iTunes Music Library.xmlへのパス（Mac OS Xでは、/Users/(username)/Music/iTunes/iTunes Music Library.xml）を設定してください。アドオンは、ここで設定したxmlファイルを解析して変換処理を行います。
+iTunes Music Library.xmlへのパス（Mac OS Xでは（"/Users/(username)/Music/iTunes/iTunes Music Library.xml"）を設定してください。アドオンは、ここで設定したxmlファイルを解析して変換処理を行います。
 
 ####ファイルパスを変換する
 
-Kodiのプレイリストファイル（m3uファイル）を生成する場合は、これをチェックしてください。
+Kodiのプレイリストファイル（m3uファイル）に出力する音楽ファイルのパスの形式が、iTunes Music Library.xmlと異なる場合（ファイルパスの文字列を一部他の文字列と置換する必要がある場合）は、これをチェックしてください。
 
 ####変換前のパス
 
-Kodiのプレイリストファイル（m3uファイル）に出力する音楽ファイルのパスの形式が、iTunes Music Library.xmlと異なる場合（ファイルパスの文字列を一部他の文字列と置換する必要がある場合）は、置換される文字列の部分（Mac OS Xでは"file:///"）をここに設定してください。
+置換される文字列の部分（Mac OS Xでは"file:///"）をここに設定してください。
 
 ####変換後のパス
 
@@ -38,10 +38,11 @@ Kodiのプレイリストファイル（m3uファイル）に出力する音楽�
 
 ####プレイリストをHTMLに変換する
 
+プレイリストファイル（HTMLファイル）を生成する場合は、これをチェックしてください。
+
 ####HTMLプレイリストのディレクトリへのパス
 
-
-
+生成されたプレイリストファイル（HTMLファイル）を書き込むディレクトリを設定してください。
 
 
 
