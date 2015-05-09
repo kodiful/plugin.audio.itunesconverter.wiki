@@ -1,4 +1,4 @@
-###Kodiアドオン：iTunesプレイリストコンバータ マニュアル
+##Kodiアドオン：iTunesプレイリストコンバータ
 
 iTunesプレイリストコンバータは、iTunesが管理しているライブラリ（iTunes Music Library）を、Kodiのプレイリストファイル（m3uファイル）に変換する機能、および、HTMLファイル（htmlファイル）に変換する機能を提供します。
 
