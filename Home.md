@@ -34,7 +34,7 @@ Kodiのプレイリストファイル（m3uファイル）に出力する音楽�
 
 ###HTML変換
 
-![アドオン設定画面（一般設定）](http://kodiful.com/misc/kodi-settings-html.png)
+![アドオン設定画面（HTML変換）](http://kodiful.com/misc/kodi-settings-html.png)
 
 ####プレイリストをHTMLに変換する
 
@@ -50,13 +50,12 @@ HTMLファイルを生成する場合は、これをチェックしてくださ�
 
 変換対象としたiTunesのプレイリスト画面です。
 
-(http://kodiful.com/misc/itunes.png)
+![iTunes画面](http://kodiful.com/misc/itunes.png)
 
 音楽ファイルが全部で25,000余りありますが、数分で変換処理が完了します。変換後はKodiのプレイリストとして、Kodi上でブラウズできます。
 
-(http://kodiful.com/misc/kodi-playlists.png)
+![Kodiプレイリスト画面](http://kodiful.com/misc/kodi-playlists.png)
 
 また、生成したHTMLファイルはブラウザでブラウズできます。
 
-(http://kodiful.com/misc/safari.png)
-
+![ブラウザ画面](http://kodiful.com/misc/safari.png)
