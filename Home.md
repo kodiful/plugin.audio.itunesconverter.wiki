@@ -12,7 +12,7 @@ iTunesプレイリストコンバータは、iTunesが管理しているライ�
 
 ###一般設定
 
-![アドオン設定画面（一般設定）](http://kodiful.com/misc/kodi-settings-m3u.png?test)
+![アドオン設定画面（一般設定）](http://kodiful.com/misc/kodi-settings-m3u.png)
 
 ####iTunes Music Library.xmlへのパス
 
