@@ -28,7 +28,7 @@ Kodiのプレイリストファイル（m3uファイル）に出力する音楽�
 
 私の環境では、以下の設定で問題なく変換ができていますが、OSやiTunesのバージョン、利用環境で差異があるかもしれませんので、確認してください。
 
-Windows 7；"file://localhost/" → ""
+Windows 7："file://localhost/" → ""
 
 Mac OS X："file://" → ""
 
