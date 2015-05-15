@@ -37,7 +37,7 @@ Mac OS X：変換前のパス="file://"、変換後のパス=""
 
 ###HTML変換
 
-![アドオン設定画面（HTML変換）](http://kodiful.com/misc/kodi-settings-html.png?aa)
+![アドオン設定画面（HTML変換）](http://kodiful.com/misc/kodi-settings-html2.png)
 
 ####プレイリストをHTMLに変換する
 
