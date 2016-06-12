@@ -12,7 +12,7 @@ iTunesプレイリストコンバータは、iTunesが管理しているライ�
 
 ###一般設定
 
-![アドオン設定画面（一般設定）](img/settings_general.png)
+![アドオン設定画面（一般設定）](wiki/img/settings_general.png)
 
 ####iTunes Music Library.xmlへのパス
 
@@ -37,7 +37,7 @@ Mac OS X：変換前のパス="file://"、変換後のパス=""
 
 ###HTML変換
 
-![アドオン設定画面（HTML変換）](img/settings_htmlconv.png)
+![アドオン設定画面（HTML変換）](wiki/img/settings_htmlconv.png)
 
 ####プレイリストをHTMLに変換する
 
