@@ -18,8 +18,8 @@ iTunesプレイリストコンバータは、iTunesが出力するライブラ�
 
 iTunesライブラリ（xmlファイル）へのパスを設定してください。
 xmlファイルは、iTunesのメニューで、ファイル > ライブラリ > ライブラリを書き出し… を選択して出力できます。
-デフォルトのファイル名はライブラリ.xmlです。
-macOSの以前のiTunesでは、/Users/(username)/Music/iTunes/iTunes Music Library.xml に自動出力されていたものです。
+デフォルトのファイル名は、ライブラリ.xml です。
+macOSの以前のiTunesでは、/Users/(username)/Music/iTunes/iTunes Music Library.xml に自動出力されていました。
 アドオンは、ここで設定したxmlファイルを解析して変換処理を行います。
 
 #### ファイルパスを変換する
