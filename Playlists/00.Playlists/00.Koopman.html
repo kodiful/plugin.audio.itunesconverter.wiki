@@ -1,0 +1,1421 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-type" content="text/html; charset=UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style type="text/css">
+*         {font-family: "メイリオ", Meiryo, "ＭＳ Ｐゴシック", "MS PGothic", "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", Osaka, sans-serif; font-size: 12pt;}
+ul        {list-style-type: none; padding-left: 0px;}
+h1        {display: none;}
+a         {color: blue;}
+.hidden   {display: none;}
+.sub      {padding-left: 20px; font-size: 10pt;}
+.sub span {color: green; font-style: italic; font-size: 10pt;}
+</style>
+<script type="text/javascript">
+function description(a) {
+  var b = a.parentNode.nextSibling;
+  while(b.nodeName != 'DIV') b = b.nextSibling;
+  b.className = b.className ? "" : "hidden";
+}
+</script>
+<title>00.Koopman</title>
+</head>
+<body>
+  <ul>
+    <li>
+      <div class="name"><a href="#48767" onclick="description(this);return false;">J.S.Bach/"Ich hatte viel Bekümmernis" BWV21 - Coro: Ich hatte viel Bekümmernis in meinem Herzen; aber deine Tröstungen erquicken meine Seele.</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1994</div>
+        <div class="sub"><span>duration:&nbsp;</span>3:43</div>
+        <div class="sub"><span>track:&nbsp;</span>2/17</div>
+        <div class="sub"><span>disc:&nbsp;</span>1/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-10-31 12:19:13</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#48901" onclick="description(this);return false;">J.S.Bach/"Weinen, Klagen, Sorgen, Zagen" BWV12 - Coro: Weinen, Klagen,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1995</div>
+        <div class="sub"><span>duration:&nbsp;</span>6:24</div>
+        <div class="sub"><span>track:&nbsp;</span>2/20</div>
+        <div class="sub"><span>disc:&nbsp;</span>4/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-10-31 13:20:58</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#48923" onclick="description(this);return false;">J.S.Bach/"Nun komm, der Heiden Heiland" BWV61 - Coro: Nun komm, der Heiden Heiland,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1995</div>
+        <div class="sub"><span>duration:&nbsp;</span>3:38</div>
+        <div class="sub"><span>track:&nbsp;</span>13/20</div>
+        <div class="sub"><span>disc:&nbsp;</span>4/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-10-31 13:26:19</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#49003" onclick="description(this);return false;">J.S.Bach/"Mein Herze schwimmt im Blut" BWV199 - Aria: Tief gebückt und voller Reue</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1995</div>
+        <div class="sub"><span>duration:&nbsp;</span>6:59</div>
+        <div class="sub"><span>track:&nbsp;</span>10/18</div>
+        <div class="sub"><span>disc:&nbsp;</span>6/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-10-31 14:09:37</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#49021" onclick="description(this);return false;">J.S.Bach/"Christen, ätzet diesen Tag" BWV63 - Coro: Christen, ätzet diesen Tag</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1995</div>
+        <div class="sub"><span>duration:&nbsp;</span>4:49</div>
+        <div class="sub"><span>track:&nbsp;</span>1/21</div>
+        <div class="sub"><span>disc:&nbsp;</span>7/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 00:53:29</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#49139" onclick="description(this);return false;">J.S.Bach/"Was mir behagt, ist nur die muntre Jagd! Jagdkantate" BWV208 - Aria: Schafe können sicher weiden,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1995</div>
+        <div class="sub"><span>duration:&nbsp;</span>4:09</div>
+        <div class="sub"><span>track:&nbsp;</span>18/24</div>
+        <div class="sub"><span>disc:&nbsp;</span>9/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 01:21:57</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#49147" onclick="description(this);return false;">J.S.Bach/"Was mir behagt, ist nur die muntre Jagd! Jagdkantate" BWV208 - Aria: Weil die wollenreichen Herden</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1995</div>
+        <div class="sub"><span>duration:&nbsp;</span>2:28</div>
+        <div class="sub"><span>track:&nbsp;</span>22/24</div>
+        <div class="sub"><span>disc:&nbsp;</span>9/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 01:23:01</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#49165" onclick="description(this);return false;">J.S.Bach/"Lass, Fürstin, lass noch einen Strahl Trauerode" BWV198 - Coro: An dir, du Fürbild großer Frauen,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1996</div>
+        <div class="sub"><span>duration:&nbsp;</span>1:42</div>
+        <div class="sub"><span>track:&nbsp;</span>7/19</div>
+        <div class="sub"><span>disc:&nbsp;</span>10/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 01:30:25</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#49171" onclick="description(this);return false;">J.S.Bach/"Lass, Fürstin, lass noch einen Strahl Trauerode" BWV198 - Coro: Doch, Königin! du stirbest nicht,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1996</div>
+        <div class="sub"><span>duration:&nbsp;</span>6:33</div>
+        <div class="sub"><span>track:&nbsp;</span>10/19</div>
+        <div class="sub"><span>disc:&nbsp;</span>10/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 01:31:36</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#49429" onclick="description(this);return false;">J.S.Bach/"Zerreißet, zersprenget, zertrümmert die Gruft Der zufriedengestellte Aeolus" BWV205 - Aria: Können nicht die roten Wangen,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1996</div>
+        <div class="sub"><span>duration:&nbsp;</span>3:11</div>
+        <div class="sub"><span>track:&nbsp;</span>31/39</div>
+        <div class="sub"><span>disc:&nbsp;</span>15/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 04:38:18</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#49459" onclick="description(this);return false;">J.S.Bach/"Lasst uns sorgen, lasst uns wachen Die Wahl des Herkules" BWV213 - Aria: Auf meinen Flügeln sollst du schweben,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1996</div>
+        <div class="sub"><span>duration:&nbsp;</span>4:38</div>
+        <div class="sub"><span>track:&nbsp;</span>7/13</div>
+        <div class="sub"><span>disc:&nbsp;</span>16/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 05:01:09</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#49463" onclick="description(this);return false;">J.S.Bach/"Lasst uns sorgen, lasst uns wachen Die Wahl des Herkules" BWV213 - Aria: Ich will dich nicht hören, ich will dich nicht wissen,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1996</div>
+        <div class="sub"><span>duration:&nbsp;</span>3:39</div>
+        <div class="sub"><span>track:&nbsp;</span>9/13</div>
+        <div class="sub"><span>disc:&nbsp;</span>16/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 05:02:04</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#49559" onclick="description(this);return false;">J.S.Bach/"Wer mich liebet, der wird mein Wort halten" BWV59 - Choral: Komm, Heiliger Geist, Herre Gott,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1997</div>
+        <div class="sub"><span>duration:&nbsp;</span>1:45</div>
+        <div class="sub"><span>track:&nbsp;</span>16/24</div>
+        <div class="sub"><span>disc:&nbsp;</span>18/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 05:40:59</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#49563" onclick="description(this);return false;">J.S.Bach/"Wer mich liebet, der wird mein Wort halten" BWV59 - Choral: Gott, Heilger Geist</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1997</div>
+        <div class="sub"><span>duration:&nbsp;</span>0:47</div>
+        <div class="sub"><span>track:&nbsp;</span>18/24</div>
+        <div class="sub"><span>disc:&nbsp;</span>18/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 05:41:42</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#49565" onclick="description(this);return false;">J.S.Bach/"Lobe den Herrn, meine Seele" BWV69 - Coro: Lobe den Herrn, meine Seele, und vergiss nicht, was er dir Gutes getan hat!</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1997</div>
+        <div class="sub"><span>duration:&nbsp;</span>5:14</div>
+        <div class="sub"><span>track:&nbsp;</span>19/24</div>
+        <div class="sub"><span>disc:&nbsp;</span>18/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 05:41:51</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#49653" onclick="description(this);return false;">J.S.Bach/"Nimm, was dein ist, und gehe hin" BWV144 - Coro: Nimm, was dein ist, und gehe hin.</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1997</div>
+        <div class="sub"><span>duration:&nbsp;</span>1:21</div>
+        <div class="sub"><span>track:&nbsp;</span>14/32</div>
+        <div class="sub"><span>disc:&nbsp;</span>20/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 06:13:53</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#49661" onclick="description(this);return false;">J.S.Bach/"Nimm, was dein ist, und gehe hin" BWV144 - Aria: Genügsamkeit</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1997</div>
+        <div class="sub"><span>duration:&nbsp;</span>2:49</div>
+        <div class="sub"><span>track:&nbsp;</span>18/32</div>
+        <div class="sub"><span>disc:&nbsp;</span>20/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 06:15:07</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#49665" onclick="description(this);return false;">J.S.Bach/"Halt im Gedächtnis Jesum Christ" BWV67 - Coro: Halt im Gedächtnis Jesum Christ, der auferstanden ist von den Toten.</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1997</div>
+        <div class="sub"><span>duration:&nbsp;</span>2:41</div>
+        <div class="sub"><span>track:&nbsp;</span>20/32</div>
+        <div class="sub"><span>disc:&nbsp;</span>20/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 06:15:45</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#49677" onclick="description(this);return false;">J.S.Bach/"Halt im Gedächtnis Jesum Christ" BWV67 - Choral: Du Friedefürst, Herr Jesu Christ,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1997</div>
+        <div class="sub"><span>duration:&nbsp;</span>0:51</div>
+        <div class="sub"><span>track:&nbsp;</span>26/32</div>
+        <div class="sub"><span>disc:&nbsp;</span>20/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 06:17:20</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#49683" onclick="description(this);return false;">J.S.Bach/"Ein ungefärbt Gemüte" BWV24 - Coro: Alles nun, das ihr wollet, dass euch die Leute tun sollen, das tut ihr ihnen.</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1997</div>
+        <div class="sub"><span>duration:&nbsp;</span>2:50</div>
+        <div class="sub"><span>track:&nbsp;</span>29/32</div>
+        <div class="sub"><span>disc:&nbsp;</span>20/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 06:18:13</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#49723" onclick="description(this);return false;">J.S.Bach/"Herr, gehe nicht ins Gericht mit deinem Knecht" BWV105 - Aria: Kann ich nur Jesum mir zum Freunde machen,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1997</div>
+        <div class="sub"><span>duration:&nbsp;</span>5:40</div>
+        <div class="sub"><span>track:&nbsp;</span>17/24</div>
+        <div class="sub"><span>disc:&nbsp;</span>21/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 06:32:27</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#49715" onclick="description(this);return false;">J.S.Bach/"Herr, gehe nicht ins Gericht mit deinem Knecht" BWV105 - Coro: Herr, gehe nicht ins Gericht mit deinem Knecht. Denn vor dir wird kein Lebendiger gerecht.</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1997</div>
+        <div class="sub"><span>duration:&nbsp;</span>5:50</div>
+        <div class="sub"><span>track:&nbsp;</span>13/24</div>
+        <div class="sub"><span>disc:&nbsp;</span>21/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 06:30:32</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#49739" onclick="description(this);return false;">J.S.Bach/"Herz und Mund und Tat und Leben" BWV147 - Coro: Herz und Mund und Tat und Leben</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1997</div>
+        <div class="sub"><span>duration:&nbsp;</span>4:09</div>
+        <div class="sub"><span>track:&nbsp;</span>1/23</div>
+        <div class="sub"><span>disc:&nbsp;</span>22/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 06:42:08</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#49757" onclick="description(this);return false;">J.S.Bach/"Herz und Mund und Tat und Leben" BWV147 - Choral: Jesus bleibet meine Freude,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1997</div>
+        <div class="sub"><span>duration:&nbsp;</span>3:13</div>
+        <div class="sub"><span>track:&nbsp;</span>10/23</div>
+        <div class="sub"><span>disc:&nbsp;</span>22/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 06:47:19</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#49821" onclick="description(this);return false;">J.S.Bach/"Erfreute Zeit im neuen Bunde" BWV83 - Aria: Erfreute Zeit im neuen Bunde,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1998</div>
+        <div class="sub"><span>duration:&nbsp;</span>6:11</div>
+        <div class="sub"><span>track:&nbsp;</span>19/24</div>
+        <div class="sub"><span>disc:&nbsp;</span>23/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 07:07:53</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#49861" onclick="description(this);return false;">J.S.Bach/"Sehet, welch eine Liebe hat uns der Vater erzeiget" BWV64 - Coro: Sehet, welch eine Liebe hat uns der Vater erzeiget, dass wir Gottes Kinder heißen.</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1998</div>
+        <div class="sub"><span>duration:&nbsp;</span>2:17</div>
+        <div class="sub"><span>track:&nbsp;</span>15/27</div>
+        <div class="sub"><span>disc:&nbsp;</span>24/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 07:17:03</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#49885" onclick="description(this);return false;">J.S.Bach/"Ihr Menschen, rühmet Gottes Liebe" BWV167 - Choral: Sei Lob und Preis mit Ehren</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1998</div>
+        <div class="sub"><span>duration:&nbsp;</span>2:06</div>
+        <div class="sub"><span>track:&nbsp;</span>27/27</div>
+        <div class="sub"><span>disc:&nbsp;</span>24/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 07:21:04</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#49887" onclick="description(this);return false;">J.S.Bach/"Ich glaube, lieber Herr, hilf meinem Unglauben!" BWV109 - Coro: Ich glaube, lieber Herr, hilf meinem Unglauben!</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1998</div>
+        <div class="sub"><span>duration:&nbsp;</span>6:13</div>
+        <div class="sub"><span>track:&nbsp;</span>1/24</div>
+        <div class="sub"><span>disc:&nbsp;</span>25/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 07:27:47</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#49897" onclick="description(this);return false;">J.S.Bach/"Ich glaube, lieber Herr, hilf meinem Unglauben!" BWV109 - Choral: Wer hofft in Gott und dem vertraut,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1998</div>
+        <div class="sub"><span>duration:&nbsp;</span>3:29</div>
+        <div class="sub"><span>track:&nbsp;</span>6/24</div>
+        <div class="sub"><span>disc:&nbsp;</span>25/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 07:30:18</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#49907" onclick="description(this);return false;">J.S.Bach/"Jesus schläft, was soll ich hoffen?" BWV81 - Aria: Schweig, aufgetürmtes Meer!</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1998</div>
+        <div class="sub"><span>duration:&nbsp;</span>5:07</div>
+        <div class="sub"><span>track:&nbsp;</span>11/24</div>
+        <div class="sub"><span>disc:&nbsp;</span>25/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 07:32:08</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#49933" onclick="description(this);return false;">J.S.Bach/"Es reißet euch ein schrecklich Ende" BWV90 - Choral: Leit uns mit deiner rechten Hand</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1998</div>
+        <div class="sub"><span>duration:&nbsp;</span>0:44</div>
+        <div class="sub"><span>track:&nbsp;</span>24/24</div>
+        <div class="sub"><span>disc:&nbsp;</span>25/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 07:36:07</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#49975" onclick="description(this);return false;">J.S.Bach/"Warum betrübst du dich, mein Herz?" BWV138 - Choral: Weil du mein Gott und Vater bist,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1998</div>
+        <div class="sub"><span>duration:&nbsp;</span>2:23</div>
+        <div class="sub"><span>track:&nbsp;</span>21/29</div>
+        <div class="sub"><span>disc:&nbsp;</span>26/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 07:49:07</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50035" onclick="description(this);return false;">J.S.Bach/"Wahrlich, wahrlich, ich sage euch" BWV86 - Arioso: Wahrlich, wahrlich, ich sage euch, so ihr den Vater etwas bitten werdet in meinem Namen, so wird er's euch geben.</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1998</div>
+        <div class="sub"><span>duration:&nbsp;</span>2:56</div>
+        <div class="sub"><span>track:&nbsp;</span>22/38</div>
+        <div class="sub"><span>disc:&nbsp;</span>27/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 08:01:40</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50039" onclick="description(this);return false;">J.S.Bach/"Wahrlich, wahrlich, ich sage euch" BWV86 - Choral: Und was der ewig gültig Gott</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1998</div>
+        <div class="sub"><span>duration:&nbsp;</span>1:41</div>
+        <div class="sub"><span>track:&nbsp;</span>24/38</div>
+        <div class="sub"><span>disc:&nbsp;</span>27/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 08:02:29</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50077" onclick="description(this);return false;">J.S.Bach/"Erfreut euch, ihr Herzen" BWV66 - Aria (Duetto): Ich furchte {zwar, nicht} des Grabes Finsternissen</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1998</div>
+        <div class="sub"><span>duration:&nbsp;</span>6:15</div>
+        <div class="sub"><span>track:&nbsp;</span>5/18</div>
+        <div class="sub"><span>disc:&nbsp;</span>28/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 08:09:26</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50129" onclick="description(this);return false;">J.S.Bach/"Ein Herz, das seinen Jesum lebend weiß" BWV134 - Aria (Duetto): Wir danken und preisen dein brünstiges Lieben</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1998</div>
+        <div class="sub"><span>duration:&nbsp;</span>7:22</div>
+        <div class="sub"><span>track:&nbsp;</span>13/27</div>
+        <div class="sub"><span>disc:&nbsp;</span>29/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 08:32:35</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50147" onclick="description(this);return false;">J.S.Bach/"Sie werden euch in den Bann tun" BWV44 - Choral: So sei nun, Seele, deine</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1998</div>
+        <div class="sub"><span>duration:&nbsp;</span>1:00</div>
+        <div class="sub"><span>track:&nbsp;</span>22/27</div>
+        <div class="sub"><span>disc:&nbsp;</span>29/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 08:36:05</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50239" onclick="description(this);return false;">J.S.Bach/"Die Zeit, die Tag und Jahre macht" BWV134a - Aria (Duetto): Es streiten, es {siegen, prangen} die {künftigen, vorigen} Zeiten</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1998</div>
+        <div class="sub"><span>duration:&nbsp;</span>8:47</div>
+        <div class="sub"><span>track:&nbsp;</span>17/21</div>
+        <div class="sub"><span>disc:&nbsp;</span>31/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 08:55:17</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50259" onclick="description(this);return false;">J.S.Bach/"Wo soll ich fliehen hin" BWV5 - Coro: Wo soll ich fliehen hin,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1999</div>
+        <div class="sub"><span>duration:&nbsp;</span>4:40</div>
+        <div class="sub"><span>track:&nbsp;</span>6/20</div>
+        <div class="sub"><span>disc:&nbsp;</span>32/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 10:19:23</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50287" onclick="description(this);return false;">J.S.Bach/"Was frag ich nach der Welt" BWV94 - Choral: Was frag ich nach der Welt!</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1999</div>
+        <div class="sub"><span>duration:&nbsp;</span>1:45</div>
+        <div class="sub"><span>track:&nbsp;</span>20/20</div>
+        <div class="sub"><span>disc:&nbsp;</span>32/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 10:24:54</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50307" onclick="description(this);return false;">J.S.Bach/"Christ unser Herr zum Jordan kam" BWV7 - Aria: Des Vaters Stimme ließ sich hören,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1999</div>
+        <div class="sub"><span>duration:&nbsp;</span>3:39</div>
+        <div class="sub"><span>track:&nbsp;</span>10/19</div>
+        <div class="sub"><span>disc:&nbsp;</span>33/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 10:30:15</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50355" onclick="description(this);return false;">J.S.Bach/"Meine Seel erhebt den Herren" BWV10 - Coro: Meine Seel erhebt den Herren,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1999</div>
+        <div class="sub"><span>duration:&nbsp;</span>3:23</div>
+        <div class="sub"><span>track:&nbsp;</span>15/21</div>
+        <div class="sub"><span>disc:&nbsp;</span>34/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 10:41:18</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50369" onclick="description(this);return false;">J.S.Bach/"Ach Herr, mich armen Sünder" BWV135 - Coro: Ach Herr, mich armen Sünder</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2000</div>
+        <div class="sub"><span>duration:&nbsp;</span>5:16</div>
+        <div class="sub"><span>track:&nbsp;</span>1/24</div>
+        <div class="sub"><span>disc:&nbsp;</span>35/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 14:28:06</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50393" onclick="description(this);return false;">J.S.Bach/"Christum wir sollen loben schon" BWV121 - Coro: Christum wir sollen loben schon,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2000</div>
+        <div class="sub"><span>duration:&nbsp;</span>2:36</div>
+        <div class="sub"><span>track:&nbsp;</span>13/24</div>
+        <div class="sub"><span>disc:&nbsp;</span>35/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 14:32:21</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50429" onclick="description(this);return false;">J.S.Bach/"Jesu, der du meine Seele" BWV78 - Coro: Jesu, der du meine Seele</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2000</div>
+        <div class="sub"><span>duration:&nbsp;</span>5:08</div>
+        <div class="sub"><span>track:&nbsp;</span>7/20</div>
+        <div class="sub"><span>disc:&nbsp;</span>36/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 14:42:29</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50483" onclick="description(this);return false;">J.S.Bach/"Du Friedefürst, Herr Jesu Christ" BWV116 - Coro: Du Friedefürst, Herr Jesu Christ,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2000</div>
+        <div class="sub"><span>duration:&nbsp;</span>4:08</div>
+        <div class="sub"><span>track:&nbsp;</span>14/26</div>
+        <div class="sub"><span>disc:&nbsp;</span>37/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 15:02:41</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50493" onclick="description(this);return false;">J.S.Bach/"Du Friedefürst, Herr Jesu Christ" BWV116 - Choral: Erleucht auch unser Sinn und Herz</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2000</div>
+        <div class="sub"><span>duration:&nbsp;</span>0:54</div>
+        <div class="sub"><span>track:&nbsp;</span>19/26</div>
+        <div class="sub"><span>disc:&nbsp;</span>37/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-01 15:04:17</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50559" onclick="description(this);return false;">J.S.Bach/"Wer nur den lieben Gott lässt walten" BWV93 - Coro: Wer nur den lieben Gott lässt walten</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2000</div>
+        <div class="sub"><span>duration:&nbsp;</span>5:14</div>
+        <div class="sub"><span>track:&nbsp;</span>7/19</div>
+        <div class="sub"><span>disc:&nbsp;</span>39/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 00:42:55</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50571" onclick="description(this);return false;">J.S.Bach/"Wer nur den lieben Gott lässt walten" BWV93 - Choral: Sing, bet und geh auf Gottes Wegen,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2000</div>
+        <div class="sub"><span>duration:&nbsp;</span>1:01</div>
+        <div class="sub"><span>track:&nbsp;</span>13/19</div>
+        <div class="sub"><span>disc:&nbsp;</span>39/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 00:45:48</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50573" onclick="description(this);return false;">J.S.Bach/"Allein zu dir, Herr Jesu Christ" BWV33 - Coro: Allein zu dir, Herr Jesu Christ,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2000</div>
+        <div class="sub"><span>duration:&nbsp;</span>4:15</div>
+        <div class="sub"><span>track:&nbsp;</span>14/19</div>
+        <div class="sub"><span>disc:&nbsp;</span>39/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 00:46:00</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50609" onclick="description(this);return false;">J.S.Bach/"Ich hab in Gottes Herz und Sinn" BWV92 - Coro: Ich hab in Gottes Herz und Sinn</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2000</div>
+        <div class="sub"><span>duration:&nbsp;</span>6:31</div>
+        <div class="sub"><span>track:&nbsp;</span>13/21</div>
+        <div class="sub"><span>disc:&nbsp;</span>40/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 00:58:27</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50635" onclick="description(this);return false;">J.S.Bach/"Also hat Gott die Welt geliebt" BWV68 - Coro: Wer an ihn gläubet,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2001</div>
+        <div class="sub"><span>duration:&nbsp;</span>2:21</div>
+        <div class="sub"><span>track:&nbsp;</span>5/25</div>
+        <div class="sub"><span>disc:&nbsp;</span>41/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 01:18:15</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50641" onclick="description(this);return false;">J.S.Bach/"Bleib bei uns, denn es will Abend werden" BWV6 - Choral: Ach bleib bei uns, Herr Jesu Christ,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2001</div>
+        <div class="sub"><span>duration:&nbsp;</span>3:45</div>
+        <div class="sub"><span>track:&nbsp;</span>8/25</div>
+        <div class="sub"><span>disc:&nbsp;</span>41/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 01:19:39</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50665" onclick="description(this);return false;">J.S.Bach/"Erhalt uns, Herr, bei deinem Wort" BWV126 - Coro: Erhalt uns, Herr, bei deinem Wort,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2000</div>
+        <div class="sub"><span>duration:&nbsp;</span>2:35</div>
+        <div class="sub"><span>track:&nbsp;</span>20/25</div>
+        <div class="sub"><span>disc:&nbsp;</span>41/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 01:23:23</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50677" onclick="description(this);return false;">J.S.Bach/"Ach wie flüchtig, ach wie nichtig" BWV26 - Coro: Ach wie flüchtig, ach wie nichtig</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2000</div>
+        <div class="sub"><span>duration:&nbsp;</span>2:32</div>
+        <div class="sub"><span>track:&nbsp;</span>1/20</div>
+        <div class="sub"><span>disc:&nbsp;</span>42/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 01:28:52</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50683" onclick="description(this);return false;">J.S.Bach/"Ach wie flüchtig, ach wie nichtig" BWV26 - Aria: An irdische Schätze das Herze zu hängen,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2000</div>
+        <div class="sub"><span>duration:&nbsp;</span>3:50</div>
+        <div class="sub"><span>track:&nbsp;</span>4/20</div>
+        <div class="sub"><span>disc:&nbsp;</span>42/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 01:30:21</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50701" onclick="description(this);return false;">J.S.Bach/"Wo Gott der Herr nicht bei uns hält" BWV178 - Coro: Wo Gott der Herr nicht bei uns hält,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2000</div>
+        <div class="sub"><span>duration:&nbsp;</span>4:08</div>
+        <div class="sub"><span>track:&nbsp;</span>13/20</div>
+        <div class="sub"><span>disc:&nbsp;</span>42/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 01:34:11</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50763" onclick="description(this);return false;">J.S.Bach/"Unser Mund sei voll Lachens" BWV110 - Coro: Unser Mund sei voll Lachens und unsre Zunge voll Rühmens. Denn der Herr hat Großes an uns getan.</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2001</div>
+        <div class="sub"><span>duration:&nbsp;</span>6:15</div>
+        <div class="sub"><span>track:&nbsp;</span>1/21</div>
+        <div class="sub"><span>disc:&nbsp;</span>44/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 01:59:42</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50831" onclick="description(this);return false;">J.S.Bach/"Bisher habt ihr nichts gebeten in meinem Namen" BWV87 - Arioso: Bisher habt ihr nichts gebeten in meinem Namen.</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2001</div>
+        <div class="sub"><span>duration:&nbsp;</span>2:08</div>
+        <div class="sub"><span>track:&nbsp;</span>14/26</div>
+        <div class="sub"><span>disc:&nbsp;</span>45/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 02:16:52</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50857" onclick="description(this);return false;">J.S.Bach/"Es ist ein trotzig und verzagt Ding" BWV176 - Coro: Es ist ein trotzig und verzagt Ding um aller Menschen Herze.</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2001</div>
+        <div class="sub"><span>duration:&nbsp;</span>1:54</div>
+        <div class="sub"><span>track:&nbsp;</span>1/28</div>
+        <div class="sub"><span>disc:&nbsp;</span>46/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 03:00:28</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50893" onclick="description(this);return false;">J.S.Bach/"Auf Christi Himmelfahrt allein" BWV128 - Coro: Auf Christi Himmelfahrt allein</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2001</div>
+        <div class="sub"><span>duration:&nbsp;</span>4:21</div>
+        <div class="sub"><span>track:&nbsp;</span>19/28</div>
+        <div class="sub"><span>disc:&nbsp;</span>46/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 03:08:08</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50921" onclick="description(this);return false;">J.S.Bach/"Ich habe genug" BWV82 - Aria: Ich freue mich auf meinen Tod,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2001</div>
+        <div class="sub"><span>duration:&nbsp;</span>3:28</div>
+        <div class="sub"><span>track:&nbsp;</span>5/19</div>
+        <div class="sub"><span>disc:&nbsp;</span>47/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 03:36:45</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50933" onclick="description(this);return false;">J.S.Bach/"Wer weiß, wie nahe mir mein Ende?" BWV27 - Choral: Welt, ade! ich bin dein müde,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2003</div>
+        <div class="sub"><span>duration:&nbsp;</span>1:16</div>
+        <div class="sub"><span>track:&nbsp;</span>11/19</div>
+        <div class="sub"><span>disc:&nbsp;</span>47/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 03:39:31</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50961" onclick="description(this);return false;">J.S.Bach/"Herr, deine Augen sehen nach dem Glauben!" BWV102 - Coro: Herr, deine Augen sehen nach dem Glauben!</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2002</div>
+        <div class="sub"><span>duration:&nbsp;</span>5:56</div>
+        <div class="sub"><span>track:&nbsp;</span>6/18</div>
+        <div class="sub"><span>disc:&nbsp;</span>48/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 03:54:25</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#50999" onclick="description(this);return false;">J.S.Bach/"Gott fähret auf mit Jauchzen" BWV43 - Coro: Gott fähret auf mit Jauchzen und der Herr mit heller Posaunen. Lobsinget, lobsinget Gott, lobsinget, lobsinget unserm Könige.</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2002</div>
+        <div class="sub"><span>duration:&nbsp;</span>3:09</div>
+        <div class="sub"><span>track:&nbsp;</span>7/25</div>
+        <div class="sub"><span>disc:&nbsp;</span>49/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 04:03:04</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51019" onclick="description(this);return false;">J.S.Bach/"Gott fähret auf mit Jauchzen" BWV43 - Choral: Du Lebensfürst, Herr Jesu Christ,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2002</div>
+        <div class="sub"><span>duration:&nbsp;</span>1:40</div>
+        <div class="sub"><span>track:&nbsp;</span>17/25</div>
+        <div class="sub"><span>disc:&nbsp;</span>49/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 04:05:47</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51033" onclick="description(this);return false;">J.S.Bach/"Brich dem Hungrigen dein Brot" BWV39 - Choral: Selig sind, die aus Erbarmen</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2002</div>
+        <div class="sub"><span>duration:&nbsp;</span>1:12</div>
+        <div class="sub"><span>track:&nbsp;</span>24/25</div>
+        <div class="sub"><span>disc:&nbsp;</span>49/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 04:08:26</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51061" onclick="description(this);return false;">J.S.Bach/"Liebster Jesu, mein Verlangen" BWV32 - Choral: Mein Gott, öffne mir die Pforten</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2002</div>
+        <div class="sub"><span>duration:&nbsp;</span>1:07</div>
+        <div class="sub"><span>track:&nbsp;</span>13/23</div>
+        <div class="sub"><span>disc:&nbsp;</span>50/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 04:22:23</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51063" onclick="description(this);return false;">J.S.Bach/"Ach Gott, wie manches Herzeleid" BWV58 - Choral e Aria: Ach Gott, wie manches Herzeleid</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2003</div>
+        <div class="sub"><span>duration:&nbsp;</span>4:13</div>
+        <div class="sub"><span>track:&nbsp;</span>14/23</div>
+        <div class="sub"><span>disc:&nbsp;</span>50/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 04:22:40</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51071" onclick="description(this);return false;">J.S.Bach/"Ach Gott, wie manches Herzeleid" BWV58 - Choral e Aria: Ich hab für mir ein schwere Reis</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2003</div>
+        <div class="sub"><span>duration:&nbsp;</span>2:26</div>
+        <div class="sub"><span>track:&nbsp;</span>18/23</div>
+        <div class="sub"><span>disc:&nbsp;</span>50/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 04:24:03</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51107" onclick="description(this);return false;">J.S.Bach/"Meine Seufzer, meine Tränen" BWV13 - Choral: So sei nun, Seele, deine</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2001</div>
+        <div class="sub"><span>duration:&nbsp;</span>0:52</div>
+        <div class="sub"><span>track:&nbsp;</span>13/18</div>
+        <div class="sub"><span>disc:&nbsp;</span>51/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 04:53:59</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51199" onclick="description(this);return false;">J.S.Bach/"Es ist dir gesagt, Mensch, was gut ist" BWV45 - Arioso: Es werden viele zu mir sagen an jenem Tage:</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2002</div>
+        <div class="sub"><span>duration:&nbsp;</span>2:43</div>
+        <div class="sub"><span>track:&nbsp;</span>19/23</div>
+        <div class="sub"><span>disc:&nbsp;</span>53/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 06:53:18</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51221" onclick="description(this);return false;">J.S.Bach/"Es wartet alles auf dich" BWV187 - Coro: Es wartet alles auf dich, dass du ihnen Speise gebest zu seiner Zeit.</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2002</div>
+        <div class="sub"><span>duration:&nbsp;</span>5:33</div>
+        <div class="sub"><span>track:&nbsp;</span>7/23</div>
+        <div class="sub"><span>disc:&nbsp;</span>54/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 06:58:41</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51227" onclick="description(this);return false;">J.S.Bach/"Es wartet alles auf dich" BWV187 - Aria: Darum sollt ihr nicht sorgen noch sagen:</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2002</div>
+        <div class="sub"><span>duration:&nbsp;</span>2:12</div>
+        <div class="sub"><span>track:&nbsp;</span>10/23</div>
+        <div class="sub"><span>disc:&nbsp;</span>54/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 07:00:06</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51233" onclick="description(this);return false;">J.S.Bach/"Es wartet alles auf dich" BWV187 - Choral: Gott hat die Erde zugericht',</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2002</div>
+        <div class="sub"><span>duration:&nbsp;</span>1:37</div>
+        <div class="sub"><span>track:&nbsp;</span>13/23</div>
+        <div class="sub"><span>disc:&nbsp;</span>54/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 07:01:11</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51253" onclick="description(this);return false;">J.S.Bach/"Was Gott tut, das ist wohlgetan" BWV98 - Aria: Meinen Jesum lass ich nicht,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2002</div>
+        <div class="sub"><span>duration:&nbsp;</span>3:56</div>
+        <div class="sub"><span>track:&nbsp;</span>23/23</div>
+        <div class="sub"><span>disc:&nbsp;</span>54/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 07:04:40</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51255" onclick="description(this);return false;">J.S.Bach/"Lobe den Herren, den mächtigen König der Ehren" BWV137 - Coro: Lobe den Herren, den mächtigen König der Ehren,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2002</div>
+        <div class="sub"><span>duration:&nbsp;</span>3:16</div>
+        <div class="sub"><span>track:&nbsp;</span>1/19</div>
+        <div class="sub"><span>disc:&nbsp;</span>55/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 07:05:59</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51257" onclick="description(this);return false;">J.S.Bach/"Lobe den Herren, den mächtigen König der Ehren" BWV137 - Aria: Lobe den Herren, der alles so herrlich regieret,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2002</div>
+        <div class="sub"><span>duration:&nbsp;</span>3:04</div>
+        <div class="sub"><span>track:&nbsp;</span>2/19</div>
+        <div class="sub"><span>disc:&nbsp;</span>55/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 07:06:33</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51259" onclick="description(this);return false;">J.S.Bach/"Lobe den Herren, den mächtigen König der Ehren" BWV137 - Aria (Duetto): Lobe den Herren, der künstlich und fein dich bereitet,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2002</div>
+        <div class="sub"><span>duration:&nbsp;</span>2:52</div>
+        <div class="sub"><span>track:&nbsp;</span>3/19</div>
+        <div class="sub"><span>disc:&nbsp;</span>55/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 07:07:04</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51287" onclick="description(this);return false;">J.S.Bach/"Schwingt freudig euch empor" BWV36 - Choral: Der du bist dem Vater gleich,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2002</div>
+        <div class="sub"><span>duration:&nbsp;</span>1:43</div>
+        <div class="sub"><span>track:&nbsp;</span>17/19</div>
+        <div class="sub"><span>disc:&nbsp;</span>55/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 07:12:49</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51293" onclick="description(this);return false;">J.S.Bach/"Gelobet sei der Herr, mein Gott" BWV129 - Coro: Gelobet sei der Herr,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2002</div>
+        <div class="sub"><span>duration:&nbsp;</span>3:43</div>
+        <div class="sub"><span>track:&nbsp;</span>1/21</div>
+        <div class="sub"><span>disc:&nbsp;</span>56/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 07:24:01</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51301" onclick="description(this);return false;">J.S.Bach/"Gelobet sei der Herr, mein Gott" BWV129 - Choral: Dem wir das Heilig itzt</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2002</div>
+        <div class="sub"><span>duration:&nbsp;</span>1:27</div>
+        <div class="sub"><span>track:&nbsp;</span>5/21</div>
+        <div class="sub"><span>disc:&nbsp;</span>56/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 07:26:11</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51337" onclick="description(this);return false;">J.S.Bach/"Gott, wie dein Name, so ist auch dein Ruhm" BWV171 - Aria: Herr, so weit die Wolken gehen,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2002</div>
+        <div class="sub"><span>duration:&nbsp;</span>4:00</div>
+        <div class="sub"><span>track:&nbsp;</span>2/21</div>
+        <div class="sub"><span>disc:&nbsp;</span>57/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 07:36:20</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51377" onclick="description(this);return false;">J.S.Bach/"Siehe, ich will viel Fischer aussenden" BWV88 - Aria: Siehe, ich will viel Fischer aussenden, spricht der Herr, die sollen sie fischen.</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2001</div>
+        <div class="sub"><span>duration:&nbsp;</span>5:45</div>
+        <div class="sub"><span>track:&nbsp;</span>1/24</div>
+        <div class="sub"><span>disc:&nbsp;</span>58/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 07:46:11</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51393" onclick="description(this);return false;">J.S.Bach/"Sei Lob und Ehr dem höchsten Gut" BWV117 - Coro: Sei Lob und Ehr dem höchsten Gut,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2003</div>
+        <div class="sub"><span>duration:&nbsp;</span>3:42</div>
+        <div class="sub"><span>track:&nbsp;</span>9/24</div>
+        <div class="sub"><span>disc:&nbsp;</span>58/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 07:50:09</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51409" onclick="description(this);return false;">J.S.Bach/"Sei Lob und Ehr dem höchsten Gut" BWV117 - Coro: So kommet vor sein Angesicht</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2003</div>
+        <div class="sub"><span>duration:&nbsp;</span>3:50</div>
+        <div class="sub"><span>track:&nbsp;</span>17/24</div>
+        <div class="sub"><span>disc:&nbsp;</span>58/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 07:53:03</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51503" onclick="description(this);return false;">J.S.Bach/"Gott, man lobet dich in der Stille" BWV120 - Coro: Jauchzet, ihr erfreuten Stimmen,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2003</div>
+        <div class="sub"><span>duration:&nbsp;</span>5:57</div>
+        <div class="sub"><span>track:&nbsp;</span>2/27</div>
+        <div class="sub"><span>disc:&nbsp;</span>61/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 09:02:04</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51513" onclick="description(this);return false;">J.S.Bach/"Lobet Gott in seinen Reichen Himmelfahrts-Oratorium" BWV11 - Coro: Lobet Gott in seinen Reichen,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2003</div>
+        <div class="sub"><span>duration:&nbsp;</span>4:22</div>
+        <div class="sub"><span>track:&nbsp;</span>7/27</div>
+        <div class="sub"><span>disc:&nbsp;</span>61/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 09:04:07</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51529" onclick="description(this);return false;">J.S.Bach/"Lobet Gott in seinen Reichen Himmelfahrts-Oratorium" BWV11 - Choral: Wenn soll es doch geschehen,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2003</div>
+        <div class="sub"><span>duration:&nbsp;</span>4:02</div>
+        <div class="sub"><span>track:&nbsp;</span>15/27</div>
+        <div class="sub"><span>disc:&nbsp;</span>61/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 09:06:48</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51545" onclick="description(this);return false;">J.S.Bach/"Der Herr ist mein getreuer Hirt" BWV112 - Coro: Der Herr ist mein getreuer Hirt,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2003</div>
+        <div class="sub"><span>duration:&nbsp;</span>2:32</div>
+        <div class="sub"><span>track:&nbsp;</span>23/27</div>
+        <div class="sub"><span>disc:&nbsp;</span>61/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 09:09:32</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51579" onclick="description(this);return false;">J.S.Bach/"Dem Gerechten muss das Licht immer wieder aufgehen" BWV195 - Coro: Dem Gerechten muss das Licht immer wieder aufgehen und Freude den frommen Herzen.</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2003</div>
+        <div class="sub"><span>duration:&nbsp;</span>4:22</div>
+        <div class="sub"><span>track:&nbsp;</span>13/18</div>
+        <div class="sub"><span>disc:&nbsp;</span>62/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 09:17:46</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51597" onclick="description(this);return false;">J.S.Bach/"Wachet auf, ruft uns die Stimme" BWV140 - Choral: Zion hört die Wächter singen,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2003</div>
+        <div class="sub"><span>duration:&nbsp;</span>3:20</div>
+        <div class="sub"><span>track:&nbsp;</span>4/23</div>
+        <div class="sub"><span>disc:&nbsp;</span>63/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 09:55:30</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51673" onclick="description(this);return false;">J.S.Bach/"In allem meinen Taten" BWV97 - Choral: So sein nun, Seele, deine</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Complete Cantatas</div>
+        <div class="sub"><span>recorded:&nbsp;</span>2002</div>
+        <div class="sub"><span>duration:&nbsp;</span>0:48</div>
+        <div class="sub"><span>track:&nbsp;</span>19/23</div>
+        <div class="sub"><span>disc:&nbsp;</span>64/67</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-02 10:56:08</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51993" onclick="description(this);return false;">J.S.Bach/Matthäus-Passion BWV244 - 3. Choral: Herzliebster Jesu, was hast du verbrochen,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Matthäus-Passion•Johannes-Passion•Mass in B Minor</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1993</div>
+        <div class="sub"><span>duration:&nbsp;</span>0:48</div>
+        <div class="sub"><span>track:&nbsp;</span>3/38</div>
+        <div class="sub"><span>disc:&nbsp;</span>1/7</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-08 13:23:07</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#52023" onclick="description(this);return false;">J.S.Bach/Matthäus-Passion BWV244 - 10. Choral: Ich bin's, ich sollte büßen,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Matthäus-Passion•Johannes-Passion•Mass in B Minor</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1993</div>
+        <div class="sub"><span>duration:&nbsp;</span>0:52</div>
+        <div class="sub"><span>track:&nbsp;</span>18/38</div>
+        <div class="sub"><span>disc:&nbsp;</span>1/7</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-08 13:26:38</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#52043" onclick="description(this);return false;">J.S.Bach/Matthäus-Passion BWV244 - 20. Aria e Coro: Ich will bei meinem Jesu wachen,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Matthäus-Passion•Johannes-Passion•Mass in B Minor</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1993</div>
+        <div class="sub"><span>duration:&nbsp;</span>5:00</div>
+        <div class="sub"><span>track:&nbsp;</span>28/38</div>
+        <div class="sub"><span>disc:&nbsp;</span>1/7</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-08 13:29:44</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#52085" onclick="description(this);return false;">J.S.Bach/Matthäus-Passion BWV244 - 37. Choral: Wer hat dich so geschlagen,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Matthäus-Passion•Johannes-Passion•Mass in B Minor</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1993</div>
+        <div class="sub"><span>duration:&nbsp;</span>0:53</div>
+        <div class="sub"><span>track:&nbsp;</span>11/28</div>
+        <div class="sub"><span>disc:&nbsp;</span>2/7</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-08 13:41:35</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#52107" onclick="description(this);return false;">J.S.Bach/Matthäus-Passion BWV244 - 44. Choral: Befiehl du deine Wege</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Matthäus-Passion•Johannes-Passion•Mass in B Minor</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1993</div>
+        <div class="sub"><span>duration:&nbsp;</span>1:00</div>
+        <div class="sub"><span>track:&nbsp;</span>22/28</div>
+        <div class="sub"><span>disc:&nbsp;</span>2/7</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-08 13:43:48</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#52113" onclick="description(this);return false;">J.S.Bach/Matthäus-Passion BWV244 - 46. Choral: Wie wunderbarlich ist doch diese Strafe!</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Matthäus-Passion•Johannes-Passion•Mass in B Minor</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1993</div>
+        <div class="sub"><span>duration:&nbsp;</span>0:50</div>
+        <div class="sub"><span>track:&nbsp;</span>25/28</div>
+        <div class="sub"><span>disc:&nbsp;</span>2/7</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-08 13:44:00</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#52127" onclick="description(this);return false;">J.S.Bach/Matthäus-Passion BWV244 - 50d. Cori: Sein Blut komme über uns und unsre Kinder.</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Matthäus-Passion•Johannes-Passion•Mass in B Minor</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1993</div>
+        <div class="sub"><span>duration:&nbsp;</span>0:35</div>
+        <div class="sub"><span>track:&nbsp;</span>4/33</div>
+        <div class="sub"><span>disc:&nbsp;</span>3/7</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-08 13:46:18</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#52141" onclick="description(this);return false;">J.S.Bach/Matthäus-Passion BWV244 - 54. Choral: O Haupt voll Blut und Wunden,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Matthäus-Passion•Johannes-Passion•Mass in B Minor</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1993</div>
+        <div class="sub"><span>duration:&nbsp;</span>2:14</div>
+        <div class="sub"><span>track:&nbsp;</span>11/33</div>
+        <div class="sub"><span>disc:&nbsp;</span>3/7</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-08 13:48:15</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#52165" onclick="description(this);return false;">J.S.Bach/Matthäus-Passion BWV244 - 62. Choral: Wenn ich einmal soll scheiden,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Matthäus-Passion•Johannes-Passion•Mass in B Minor</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1993</div>
+        <div class="sub"><span>duration:&nbsp;</span>1:15</div>
+        <div class="sub"><span>track:&nbsp;</span>23/33</div>
+        <div class="sub"><span>disc:&nbsp;</span>3/7</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-08 13:51:58</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#52185" onclick="description(this);return false;">J.S.Bach/Matthäus-Passion BWV244 - 68. Coro: Wir setzen uns mit Tränen nieder</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Matthäus-Passion•Johannes-Passion•Mass in B Minor</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1993</div>
+        <div class="sub"><span>duration:&nbsp;</span>6:02</div>
+        <div class="sub"><span>track:&nbsp;</span>33/33</div>
+        <div class="sub"><span>disc:&nbsp;</span>3/7</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-08 13:54:33</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51853" onclick="description(this);return false;">J.S.Bach/Johanness-Passion BWV245 - 1. Coro: Herr, unser Herrscher, dessen Ruhm</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Matthäus-Passion•Johannes-Passion•Mass in B Minor</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1994</div>
+        <div class="sub"><span>duration:&nbsp;</span>9:47</div>
+        <div class="sub"><span>track:&nbsp;</span>1/40</div>
+        <div class="sub"><span>disc:&nbsp;</span>4/7</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-08 12:54:26</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51865" onclick="description(this);return false;">J.S.Bach/Johanness-Passion BWV245 - 3. Choral: O große Lieb, o Lieb ohn alle Maße,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Matthäus-Passion•Johannes-Passion•Mass in B Minor</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1994</div>
+        <div class="sub"><span>duration:&nbsp;</span>0:47</div>
+        <div class="sub"><span>track:&nbsp;</span>7/40</div>
+        <div class="sub"><span>disc:&nbsp;</span>4/7</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-08 12:56:38</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51881" onclick="description(this);return false;">J.S.Bach/Johanness-Passion BWV245 - 11. Choral: Wer hat dich so geschlagen,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Matthäus-Passion•Johannes-Passion•Mass in B Minor</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1994</div>
+        <div class="sub"><span>duration:&nbsp;</span>1:30</div>
+        <div class="sub"><span>track:&nbsp;</span>15/40</div>
+        <div class="sub"><span>disc:&nbsp;</span>4/7</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-08 12:59:40</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51905" onclick="description(this);return false;">J.S.Bach/Johanness-Passion BWV245 - 17. Choral: Ach großer König, groß zu allen Zeiten,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Matthäus-Passion•Johannes-Passion•Mass in B Minor</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1994</div>
+        <div class="sub"><span>duration:&nbsp;</span>1:25</div>
+        <div class="sub"><span>track:&nbsp;</span>27/40</div>
+        <div class="sub"><span>disc:&nbsp;</span>4/7</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-08 13:02:24</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51963" onclick="description(this);return false;">J.S.Bach/Johanness-Passion BWV245 - 28. Choral: Er nahm alles wohl in acht</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Matthäus-Passion•Johannes-Passion•Mass in B Minor</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1994</div>
+        <div class="sub"><span>duration:&nbsp;</span>0:59</div>
+        <div class="sub"><span>track:&nbsp;</span>16/28</div>
+        <div class="sub"><span>disc:&nbsp;</span>5/7</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-08 13:11:39</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51801" onclick="description(this);return false;">J.S.Bach/Messe in h BWV232 - 1. Coro: Kyrie eleison.</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Matthäus-Passion•Johannes-Passion•Mass in B Minor</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1995</div>
+        <div class="sub"><span>duration:&nbsp;</span>8:52</div>
+        <div class="sub"><span>track:&nbsp;</span>1/12</div>
+        <div class="sub"><span>disc:&nbsp;</span>6/7</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-08 12:32:19</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51807" onclick="description(this);return false;">J.S.Bach/Messe in h BWV232 - 4. Coro: Gloria in excelsis Deo.</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Matthäus-Passion•Johannes-Passion•Mass in B Minor</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1995</div>
+        <div class="sub"><span>duration:&nbsp;</span>1:42</div>
+        <div class="sub"><span>track:&nbsp;</span>4/12</div>
+        <div class="sub"><span>disc:&nbsp;</span>6/7</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-08 12:34:35</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51809" onclick="description(this);return false;">J.S.Bach/Messe in h BWV232 - 5. Coro: Et in terra pax hominibus bonae voluntatis.</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Matthäus-Passion•Johannes-Passion•Mass in B Minor</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1995</div>
+        <div class="sub"><span>duration:&nbsp;</span>4:39</div>
+        <div class="sub"><span>track:&nbsp;</span>5/12</div>
+        <div class="sub"><span>disc:&nbsp;</span>6/7</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-08 12:34:56</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#51817" onclick="description(this);return false;">J.S.Bach/Messe in h BWV232 - 9. Coro: Qui tollis peccata mundi,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Matthäus-Passion•Johannes-Passion•Mass in B Minor</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1995</div>
+        <div class="sub"><span>duration:&nbsp;</span>3:25</div>
+        <div class="sub"><span>track:&nbsp;</span>9/12</div>
+        <div class="sub"><span>disc:&nbsp;</span>6/7</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-08 12:36:59</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#52457" onclick="description(this);return false;">J.S.Bach/Weihnachtsoratorium BWV248 - IV6. Aria: Mein Heiland, gib mir Kraft und Mut,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Weihnachts-Oratorium</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1996</div>
+        <div class="sub"><span>duration:&nbsp;</span>4:36</div>
+        <div class="sub"><span>track:&nbsp;</span>6/29</div>
+        <div class="sub"><span>disc:&nbsp;</span>2/2</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-18 11:56:51</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#52481" onclick="description(this);return false;">J.S.Bach/Weihnachtsoratorium BWV248 - V11. Choral: Wohl kein schöner Fürstensaal,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Weihnachts-Oratorium</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1996</div>
+        <div class="sub"><span>duration:&nbsp;</span>1:02</div>
+        <div class="sub"><span>track:&nbsp;</span>18/29</div>
+        <div class="sub"><span>disc:&nbsp;</span>2/2</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-18 12:00:57</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#52503" onclick="description(this);return false;">J.S.Bach/Weihnachtsoratorium BWV248 - VI11. Choral: An eurer Feinde Schar,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>J.S.Bach/Weihnachts-Oratorium</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1996</div>
+        <div class="sub"><span>duration:&nbsp;</span>3:10</div>
+        <div class="sub"><span>track:&nbsp;</span>29/29</div>
+        <div class="sub"><span>disc:&nbsp;</span>2/2</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-18 12:04:05</div>
+      </div>
+    </li>
+    <li>
+      <div class="name"><a href="#52203" onclick="description(this);return false;">J.S.Bach/Osteroratorium BWV249 - 9. Aria: Saget, saget mir geschwinde,</a></div>
+      <div class="hidden">
+        <div class="sub"><span>artist:&nbsp;</span>Koopman/The Amsterdam Baroque Orchestra & Choir</div>
+        <div class="sub"><span>album:&nbsp;</span>Easter Oratorio•Magnificat</div>
+        <div class="sub"><span>recorded:&nbsp;</span>1998</div>
+        <div class="sub"><span>duration:&nbsp;</span>5:47</div>
+        <div class="sub"><span>track:&nbsp;</span>9/23</div>
+        <div class="sub"><span>disc:&nbsp;</span>1/1</div>
+        <div class="sub"><span>added:&nbsp;</span>2014-11-11 13:24:39</div>
+      </div>
+    </li>
+  </ul>
+</body>
+</html>
+
