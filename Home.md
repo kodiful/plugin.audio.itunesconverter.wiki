@@ -35,6 +35,12 @@ Windows 7：変換前のパス="file://localhost/"、変換後のパス=""
 
 macOS：変換前のパス="file://"、変換後のパス=""
 
+|OS|変換前のパス|変換後のパス|
+|:---|:---|:---|
+|Windows 7|file://localhost/||
+|Windows 10|file://localhost/||
+|macOS|file://||
+
 
 ***
 
